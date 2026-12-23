@@ -1,0 +1,11 @@
+# Chỉ đưa lên Git những file được liệt kê dưới đây. Tài liệu của giảng viên,
+# bài làm, ảnh, PDF, file zip và thông tin cá nhân đều nằm ngoài danh sách.
+/*
+!/.gitignore
+!/.gitattributes
+!/CLAUDE.md
+!/README.md
+!/scripts/
+!/workflow/
+__pycache__/
+*.local.md
